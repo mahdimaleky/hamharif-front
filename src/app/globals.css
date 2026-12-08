@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+
+  --hh-bg: #090B18;          /* پس‌زمینه اصلی صفحات (Canvas) */
+  --hh-surface: #15182B;     /* کارت‌ها، سایدبار، هدر، باتم‌نویگیشن و فیلدها */
+  --hh-raised: #20243B;      /* سطوح برجسته، تب‌های فعال، دکمه‌های ثانویه و Hover */
+  --hh-border: #303550;      /* حاشیه کارت‌ها، اینپوت‌ها، جداول و جداکننده‌ها */
+  --hh-text: #F5F5FF;        /* متن اصلی و تیترها */
+  --hh-muted: #ADB4D0;       /* متن‌های توضیحی، لیبل‌ها و آیکون‌های غیرفعال */
+
+  --hh-purple: #A36AFF;      /* رنگ برند اصلی، لینک‌های فعال و بج‌ها */
+  --hh-pink: #E631FF;        /* هایلایت نئونی، دکمه مرکزی «رقابت» و بج اعلان‌ها */
+  --hh-cyan: #42DCEB;        /* اطلاعات زنده، موجودی کیف پول، XP و سطح ELO */
+  --hh-green: #4DE0AC;       /* تأییدشده، فعال، سالم، نشان خانواده و ایستگاه آزاد */
+  --hh-gold: #FFD16B;        /* امتیاز ستاره، تایمر رزرو در انتظار، تعمیرات و پاداش‌ها */
+  --hh-red: #FF778C;         /* خطاها، هشدارها، خارج از سرویس، لغو و اختلافات */
+
+  --hh-cta-from: #7526E4;    /* شروع گرادینت دکمه اصلی CTA */
+  --hh-cta-to: #962CDC;      /* پایان گرادینت دکمه اصلی CTA */
+
+  --radius-sm: 12px;         /* اینپوت‌ها، دکمه‌ها و تب‌های کوچک */
+  --radius-md: 20px;         /* کارت‌ها و مودال‌ها */
+  --radius-lg: 28px;         /* بنرهای هیرو و نوار ناوبری شناور پایین */
+}
+
+@theme inline {
+  --color-hh-bg: var(--hh-bg);
+  --color-hh-surface: var(--hh-surface);
+  --color-hh-raised: var(--hh-raised);
+  --color-hh-border: var(--hh-border);
+  --color-hh-text: var(--hh-text);
+  --color-hh-muted: var(--hh-muted);
+
+  --color-hh-purple: var(--hh-purple);
+  --color-hh-pink: var(--hh-pink);
+  --color-hh-cyan: var(--hh-cyan);
+  --color-hh-green: var(--hh-green);
+  --color-hh-gold: var(--hh-gold);
+  --color-hh-red: var(--hh-red);
+
+  --color-hh-cta-from: var(--hh-cta-from);
+  --color-hh-cta-to: var(--hh-cta-to);
+
+  --radius-hh-sm: var(--radius-sm);
+  --radius-hh-md: var(--radius-md);
+  --radius-hh-lg: var(--radius-lg);
+
+  --font-sans: var(--font-vazirmatn), "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    background-color: var(--hh-bg);
+    color: var(--hh-text);
+    font-feature-settings: "ss01" 1;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--hh-bg);
+    color: var(--hh-text);
+    font-family: var(--font-vazirmatn), "Vazirmatn", system-ui, sans-serif;
+    font-feature-settings: "ss01" 1;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: var(--hh-border);
+  }
+}
+
+/* Tabular numbers for timers, ranks, scores, percentages and IRR amounts */
+.hh-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Primary CTA gradient from Figma Foundations */
+.hh-cta-gradient {
+  background-image: linear-gradient(135deg, var(--hh-cta-from), var(--hh-cta-to));
+}
+
+.hh-cta-gradient:hover {
+  filter: brightness(1.08);
+}
+
+/* Controlled neon glow for primary competitive CTA & badges */
+.hh-glow-pink {
+  box-shadow: 0 0 24px rgba(230, 49, 255, 0.45), 0 8px 20px rgba(117, 38, 228, 0.35);
+}
+
+.hh-glow-purple {
+  box-shadow: 0 0 20px rgba(163, 106, 255, 0.25);
+}
+
+/* Horizontal rail without jarring scrollbar */
+.hh-rail {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hh-rail::-webkit-scrollbar {
+  display: none;
+}
+

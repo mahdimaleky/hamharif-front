@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="turfBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1B1E"/>
+      <stop offset="1" stop-color="#11382D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#turfBg)"/>
+  <rect x="70" y="60" width="660" height="380" rx="20" stroke="#4DE0AC" stroke-opacity="0.55" stroke-width="3"/>
+  <line x1="400" y1="60" x2="400" y2="440" stroke="#4DE0AC" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="400" cy="250" r="68" stroke="#4DE0AC" stroke-opacity="0.5" stroke-width="3"/>
+  <circle cx="400" cy="250" r="24" fill="#F5F5FF" fill-opacity="0.9"/>
+</svg>
+

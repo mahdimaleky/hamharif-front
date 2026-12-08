@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="trophyBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#120E29"/>
+      <stop offset="1" stop-color="#2D154E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="320" y1="90" x2="480" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE79E"/>
+      <stop offset="0.5" stop-color="#FFD16B"/>
+      <stop offset="1" stop-color="#D99B26"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#trophyBg)"/>
+  <circle cx="400" cy="230" r="190" fill="#E631FF" fill-opacity="0.18"/>
+  <path d="M310 110 H490 V200 C490 255 450 295 400 295 C350 295 310 255 310 200 V110 Z" fill="url(#gold)"/>
+  <path d="M310 135 H255 C255 185 275 215 310 220" stroke="#FFD16B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M490 135 H545 C545 185 525 215 490 220" stroke="#FFD16B" stroke-width="14" stroke-linecap="round"/>
+  <rect x="382" y="292" width="36" height="65" fill="url(#gold)"/>
+  <rect x="330" y="355" width="140" height="32" rx="10" fill="url(#gold)"/>
+</svg>
+
